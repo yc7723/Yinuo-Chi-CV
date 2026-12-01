@@ -14,9 +14,9 @@ const paths = {
 };
 
 const coordinates = {
-  plaza: [49, 57], school: [21.5, 29], research: [51.7, 24],
-  theater: [81, 29.5], market: [18, 53.5], writing: [80, 54.5],
-  finance: [23, 78.6], community: [70, 78.2]
+  plaza: [50.5, 65], school: [19.5, 33], research: [51, 28],
+  theater: [82, 36], market: [17, 57], writing: [83, 60],
+  finance: [20.5, 87], community: [70, 87]
 };
 
 const storageKey = 'east71-town-visited';

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="池一诺的个人网站。点击东71街小镇里的地标，探索她的经历、项目与公众号写作。">
-  <meta name="theme-color" content="#f6f0e2">
+  <meta name="theme-color" content="#e7f0f3">
   <title>东71街小镇 · 池一诺</title>
   <link rel="icon" href="assets/town-icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script src="places.js" defer></script>
-  <script src="town.js" defer></script>
+  <script src="town.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#directory">跳到地点一览</a>
@@ -26,23 +26,19 @@
   <main class="page">
     <section class="intro" aria-labelledby="title">
       <div>
-        <div class="eyebrow"><span aria-hidden="true"></span> YINUO CHI’S LITTLE TOWN</div>
         <h1 id="title">东<span>71</span>街小镇</h1>
-        <p>你好，我是池一诺。沿着小路逛逛，就能看到我做过的事、走过的地方和写下的故事。</p>
-      </div>
-      <div class="passport" aria-hidden="true">
-        <span data-icon="compass"></span><div><small>VISITOR MAP</small><strong>欢迎来串门</strong></div>
+        <p>你好，我是池一诺。点一座小屋，看看我的经历和故事。</p>
       </div>
     </section>
 
     <section class="explore" id="town-map" aria-label="探索小镇">
       <div class="map-bar">
-        <div class="map-heading"><span data-icon="map" aria-hidden="true"></span><h2>小镇地图</h2><span class="map-hint">点击地标，进屋看看</span></div>
+        <div class="map-heading"><span data-icon="map" aria-hidden="true"></span><h2>小镇地图</h2></div>
         <a href="#directory" class="list-link"><span data-icon="list" aria-hidden="true"></span> 地点一览</a>
       </div>
       <div class="map-frame">
         <div class="map-scene" id="map-scene">
-          <img class="island" src="assets/town-map.webp" alt="" fetchpriority="high" width="1536" height="1024">
+          <img class="island" src="assets/town-map.webp?v=2" alt="" fetchpriority="high" width="1672" height="941">
           <div id="pins" class="pins" role="group" aria-label="地图地标"></div>
         </div>
         <div class="map-footer">
