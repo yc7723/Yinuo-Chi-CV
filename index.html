@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="池一诺的个人网站。点击东71街小镇里的地标，探索她的经历、项目与公众号写作。">
+  <meta name="theme-color" content="#f6f0e2">
+  <title>东71街小镇 · 池一诺</title>
+  <link rel="icon" href="assets/town-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="places.js" defer></script>
+  <script src="town.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#directory">跳到地点一览</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./" class="wordmark"><span class="brand-icon" data-icon="compass" aria-hidden="true"></span><span>EAST 71ST <b>ST.</b></span></a>
+      <nav aria-label="主导航" class="topnav">
+        <a class="map-link" href="#town-map"><span data-icon="map" aria-hidden="true"></span> 小镇地图</a>
+        <button type="button" data-open="plaza"><span data-icon="person" aria-hidden="true"></span> 关于我</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <div class="eyebrow"><span aria-hidden="true"></span> YINUO CHI’S LITTLE TOWN</div>
+        <h1 id="title">东<span>71</span>街小镇</h1>
+        <p>你好，我是池一诺。沿着小路逛逛，就能看到我做过的事、走过的地方和写下的故事。</p>
+      </div>
+      <div class="passport" aria-hidden="true">
+        <span data-icon="compass"></span><div><small>VISITOR MAP</small><strong>欢迎来串门</strong></div>
+      </div>
+    </section>
+
+    <section class="explore" id="town-map" aria-label="探索小镇">
+      <div class="map-bar">
+        <div class="map-heading"><span data-icon="map" aria-hidden="true"></span><h2>小镇地图</h2><span class="map-hint">点击地标，进屋看看</span></div>
+        <a href="#directory" class="list-link"><span data-icon="list" aria-hidden="true"></span> 地点一览</a>
+      </div>
+      <div class="map-frame">
+        <div class="map-scene" id="map-scene">
+          <img class="island" src="assets/town-map.webp" alt="" fetchpriority="high" width="1536" height="1024">
+          <div id="pins" class="pins" role="group" aria-label="地图地标"></div>
+        </div>
+        <div class="map-footer">
+          <span class="map-key"><span class="key-dot"></span> <span id="visited" aria-live="polite">已探索 0 / 8 个地点</span></span>
+          <span class="map-credit">东71街 · 池一诺</span>
+        </div>
+        <noscript><p>请开启 JavaScript 以使用地图和查看经历。</p></noscript>
+      </div>
+    </section>
+
+    <section class="directory" id="directory" aria-labelledby="directory-title">
+      <div class="directory-heading"><h2 id="directory-title">地点一览</h2><a class="back-map" href="#town-map">回到地图 <span data-icon="compass" aria-hidden="true"></span></a></div>
+      <div class="directory-items" id="directory-items"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>东71街小镇</span><span>池一诺 · Yinuo Chi</span></footer>
+
+  <dialog class="room" id="room" aria-labelledby="room-title">
+    <div class="room-shell">
+      <header class="room-header">
+        <span class="room-icon" id="room-icon" aria-hidden="true"></span>
+        <div><p id="room-category"></p><h2 id="room-title" tabindex="-1"></h2></div>
+        <button id="room-close" class="room-close" type="button" aria-label="关闭，回到地图"><span data-icon="close" aria-hidden="true"></span></button>
+      </header>
+      <div class="room-scroll" id="room-scroll"></div>
+      <footer class="room-footer"><button class="room-back" id="room-back" type="button"><span data-icon="map" aria-hidden="true"></span> 返回地图</button><button class="room-next" id="room-next" type="button"></button></footer>
+    </div>
+  </dialog>
+</body>
+</html>
